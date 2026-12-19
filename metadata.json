@@ -1,0 +1,6 @@
+{
+  "name": "ORCIA",
+  "description": "Plateforme d'orchestration agentique d'entreprise avec navigation contextuelle à barre latérale unique.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
